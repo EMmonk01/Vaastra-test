@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritage | Vaastra — The Heritage Craft</title>
+<meta name="description" content="The story of Muga silk, the family loom, and the motifs woven into every Vaastra piece.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page-hero{
+    background: var(--ivory); padding: 90px 0 60px; text-align:center;
+    border-bottom: 1px solid var(--line);
+  }
+  .page-hero h1{ font-size: clamp(34px,5vw,56px); font-weight:300; max-width: 720px; margin: 0 auto 18px; }
+  .page-hero h1 em{ font-style: italic; font-weight:600; color: var(--maroon); }
+  .page-hero p{ max-width: 520px; margin: 0 auto; color: var(--ink-soft); }
+
+  /* process sequence — real, ordered stages, so numerals are justified */
+  .process{ display:flex; flex-direction:column; gap: 0; }
+  .stage{
+    display:grid; grid-template-columns: 90px 1fr 1fr; gap: 36px;
+    padding: 44px 0; border-top: 1px solid var(--line);
+    align-items:start;
+  }
+  .stage:first-child{ border-top:none; }
+  .stage-copy h3{ font-size: 24px; margin-bottom: 12px; }
+  .stage-copy p{ color: var(--ink-soft); }
+  .stage-visual{
+    aspect-ratio: 5/4;
+    background: linear-gradient(155deg, var(--ivory) 0%, var(--gold-light) 140%);
+    border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .stage-visual span{ font-family: var(--font-mono); font-size:10px; letter-spacing:0.1em; color: rgba(31,27,20,0.4); text-align:center; padding:0 16px; }
+  @media (max-width: 880px){
+    .stage{ grid-template-columns: 60px 1fr; }
+    .stage .photo-slot{ grid-column: 1 / -1; order:3; }
+  }
+
+  /* quote */
+  .quote-block{
+    max-width: 720px; margin: 0 auto; text-align:center;
+  }
+  .quote-block blockquote{
+    font-family: var(--font-display); font-style: italic; font-weight: 400;
+    font-size: clamp(22px,3vw,30px); line-height:1.5; color: var(--ivory-soft);
+    margin: 0 0 18px;
+  }
+  .quote-block cite{ font-family: var(--font-mono); font-size:11px; letter-spacing:0.12em; color: var(--gold-light); font-style:normal; }
+
+  /* full motif lexicon */
+  .lex-grid{ display:grid; grid-template-columns: repeat(2,1fr); gap: 1px; background: var(--line); border:1px solid var(--line); }
+  .lex-item{ background: var(--ivory-soft); padding: 34px; }
+  .lex-item h4{ font-size: 19px; margin-bottom: 10px; }
+  .lex-item p{ color: var(--ink-soft); font-size:15px; }
+  @media (max-width: 760px){ .lex-grid{ grid-template-columns: 1fr; } }
+
+  .sustain{ display:grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items:center; }
+  .sustain-visual{
+    aspect-ratio: 1/1;
+    background: repeating-conic-gradient(from 0deg, var(--moss) 0deg 12deg, var(--ivory) 12deg 24deg);
+    border-radius: 50%;
+    opacity: 0.9;
+  }
+  @media (max-width: 760px){ .sustain{ grid-template-columns:1fr; } .sustain-visual{ order:-1; max-width:240px; margin:0 auto; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Vaastra — The Heritage Craft">
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="heritage.html" class="active">Heritage</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <span class="tag">Heritage</span>
+  <h1 style="margin-top:18px;">From cocoon to cloth, <em>under one roof.</em></h1>
+  <p>Four stages, one household. Nothing here is bought in halfway through.</p>
+</section>
+
+<div class="gamosa-border"></div>
+
+<section class="section">
+  <div class="wrap reveal">
+    <div class="process">
+      <div class="stage">
+        <span class="selvedge">I</span>
+        <div class="stage-copy">
+          <h3>Rearing</h3>
+          <p>Muga silkworms feed only on Som and Sualu leaves native to Assam. They cannot be farmed at scale anywhere else — which is the entire reason this silk has stayed rare instead of becoming another mass commodity.</p>
+        </div>
+        <div class="photo-slot ar-54">
+          <img src="images/process-rearing.jpg" alt="Muga silkworm rearing" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="ph" style="display:none;"><span>PHOTO: REARING / COCOONS<br>images/process-rearing.jpg</span></div>
+        </div>
+      </div>
+      <div class="stage">
+        <span class="selvedge">II</span>
+        <div class="stage-copy">
+          <h3>Reeling</h3>
+          <p>The cocoons are reeled into raw thread by hand. This is slow, repetitive work, and it's also where Muga's signature golden colour first becomes visible — it's natural to the fibre, never added later.</p>
+        </div>
+        <div class="photo-slot ar-54 tone-2">
+          <img src="images/process-reeling.jpg" alt="Hand reeling Muga silk" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="ph" style="display:none;"><span>PHOTO: HAND REELING<br>images/process-reeling.jpg</span></div>
+        </div>
+      </div>
+      <div class="stage">
+        <span class="selvedge">III</span>
+        <div class="stage-copy">
+          <h3>Dyeing &amp; Setting the Warp</h3>
+          <p>Some pieces stay undyed to let the natural gold speak for itself. Others are dyed in small batches before the warp is set on the loom by hand, thread by thread.</p>
+        </div>
+        <div class="photo-slot ar-54 tone-3">
+          <img src="images/process-dyeing.jpg" alt="Dyeing and setting the warp" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="ph" style="display:none;"><span>PHOTO: WARPING / DYEING<br>images/process-dyeing.jpg</span></div>
+        </div>
+      </div>
+      <div class="stage">
+        <span class="selvedge">IV</span>
+        <div class="stage-copy">
+          <h3>Weaving</h3>
+          <p>Depending on the motif, one mekhela sador can take anywhere from three to seven weeks on the loom. The weaver who starts a piece is the one who finishes it — no piece changes hands mid-way.</p>
+        </div>
+        <div class="photo-slot ar-54 tone-4">
+          <img src="images/process-weaving.jpg" alt="Weaving at the loom" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="ph" style="display:none;"><span>PHOTO: AT THE LOOM<br>images/process-weaving.jpg</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--ink">
+  <div class="wrap reveal quote-block">
+    <blockquote>"People keep asking when we'll move production out, to go faster. We tell them the loom isn't a bottleneck. It's the entire point."</blockquote>
+    <cite>— From the family that weaves every Vaastra piece</cite>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <span class="tag tag--gold">The Full Lexicon</span>
+      <h2>Every motif has a name. Now you'll know it too.</h2>
+    </div>
+    <div class="lex-grid">
+      <div class="lex-item">
+        <h4>Kingkhap</h4>
+        <p>A dense floral-and-vine pattern historically associated with Ahom-era royal dress, traditionally woven for ceremonial sadors.</p>
+      </div>
+      <div class="lex-item">
+        <h4>Japi Border</h4>
+        <p>Radiating triangular lines borrowed from the shape of the Japi, the bamboo-and-cloth hat seen across Assamese festivals.</p>
+      </div>
+      <div class="lex-item">
+        <h4>Anchu</h4>
+        <p>The small teeth-like triangles that edge a gamusa or sador — a finishing detail with its own name and its own meaning of completeness.</p>
+      </div>
+      <div class="lex-item">
+        <h4>Phul Sador</h4>
+        <p>Literally "flowered shawl" — small floral buta scattered across the body of the cloth rather than confined to a border.</p>
+      </div>
+      <div class="lex-item">
+        <h4>Gos-Buta</h4>
+        <p>A tree or plant-form motif, often placed at the corners of a sador, sometimes read as a small blessing for the wearer.</p>
+      </div>
+      <div class="lex-item">
+        <h4>Miri Motif</h4>
+        <p>Geometric patterning drawn from Mising (Miri) weaving traditions, adapted here in a contemporary, restrained palette.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight" style="background: var(--ivory);">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <span class="tag">Our Workplace</span>
+      <h2 style="font-size:30px;">Two addresses, one family business.</h2>
+      <p style="margin-top:14px; color:var(--ink-soft);">The manufacturing happens in Naruathan, Dhemaji — our head office in Amulapotty, Dibrugarh handles orders and dispatch. Slide through to see both.</p>
+    </div>
+    <div class="slider-wrap">
+      <div class="slider">
+        <div class="slide">
+          <div class="photo-slot ar-45">
+            <img src="images/workplace-01.jpg" alt="Manufacturing unit, Naruathan, Dhemaji" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="ph" style="display:none;"><span>PHOTO: MANUFACTURING UNIT<br>images/workplace-01.jpg</span></div>
+          </div>
+          <span class="slide-cap">Manufacturing Unit — Naruathan, Dhemaji</span>
+        </div>
+        <div class="slide">
+          <div class="photo-slot ar-45 tone-2">
+            <img src="images/workplace-02.jpg" alt="Weaver at the loom" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="ph" style="display:none;"><span>PHOTO: AT THE LOOM<br>images/workplace-02.jpg</span></div>
+          </div>
+          <span class="slide-cap">At the Loom</span>
+        </div>
+        <div class="slide">
+          <div class="photo-slot ar-45 tone-3">
+            <img src="images/workplace-03.jpg" alt="Yarn and raw materials" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="ph" style="display:none;"><span>PHOTO: YARN &amp; MATERIALS<br>images/workplace-03.jpg</span></div>
+          </div>
+          <span class="slide-cap">Reeled Yarn, Ready to Weave</span>
+        </div>
+        <div class="slide">
+          <div class="photo-slot ar-45 tone-4">
+            <img src="images/workplace-04.jpg" alt="Head office, Amulapotty, Dibrugarh" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="ph" style="display:none;"><span>PHOTO: HEAD OFFICE<br>images/workplace-04.jpg</span></div>
+          </div>
+          <span class="slide-cap">Head Office — Amulapotty, Dibrugarh</span>
+        </div>
+        <div class="slide">
+          <div class="photo-slot ar-45">
+            <img src="images/workplace-05.jpg" alt="Finished pieces ready for dispatch" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="ph" style="display:none;"><span>PHOTO: READY FOR DISPATCH<br>images/workplace-05.jpg</span></div>
+          </div>
+          <span class="slide-cap">Packed and Ready — PAN India Delivery</span>
+        </div>
+      </div>
+      <div class="slider-nav">
+        <button class="slider-prev" aria-label="Previous">←</button>
+        <button class="slider-next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="wrap reveal">
+    <div class="sustain">
+      <div>
+        <span class="tag">Why Slow Is the Point</span>
+        <h2 style="font-size:30px; margin: 16px 0 18px;">We're not competing with fast fashion. We're the opposite of it.</h2>
+        <p style="color:var(--ink-soft);">A power-loom imitation can copy a Muga pattern in a day. It cannot copy the fibre, and it cannot copy the weeks of human attention that go into a real piece. We'd rather make fewer garments that last twenty years than flood a market with things that don't.</p>
+      </div>
+      <div class="sustain-visual" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>Ready to see what's <em>currently on the loom?</em></h2>
+  <a href="shop.html" class="btn btn--ghost-light">Browse the Collection</a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Vaastra — The Heritage Craft</h4>
+        <p style="max-width:280px;">Handwoven Assamese ethnic wear — mekhela sador, riha, gamusa and more — made under one roof in Assam. Custom orders welcome. PAN India delivery.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <p class="addr"><strong>Manufacturing Unit</strong>Naruathan, Dhemaji, Assam</p>
+        <p class="addr"><strong>Head Office</strong>Amulapotty, Dibrugarh, Assam</p>
+      </div>
+      <div>
+        <h4>Reach Us</h4>
+        <a href="mailto:vaastratheheritagecraft@gmail.com">vaastratheheritagecraft@gmail.com</a>
+        <a href="tel:+918876941629">+91 88769 41629</a>
+        <a href="tel:+916003505611">+91 60035 05611</a>
+        <a href="https://www.instagram.com/vaastraofficial_?igsh=aXozMmFtamo1ZGp5" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/profile.php?id=61585839546589" target="_blank" rel="noopener">Facebook ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vaastra — The Heritage Craft, Assam.</span>
+      <span>Woven by hand. Always.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

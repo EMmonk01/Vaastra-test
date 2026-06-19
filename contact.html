@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Vaastra — The Heritage Craft</title>
+<meta name="description" content="Get in touch with Vaastra for orders, custom weaves, and PAN India delivery.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,400&family=Work+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .page-hero{
+    background: var(--ivory); padding: 90px 0 60px; text-align:center;
+    border-bottom: 1px solid var(--line);
+  }
+  .page-hero h1{ font-size: clamp(34px,5vw,52px); font-weight:300; max-width: 620px; margin: 0 auto 18px; }
+  .page-hero h1 em{ font-style: italic; font-weight:600; color: var(--maroon); }
+  .page-hero p{ max-width: 480px; margin: 0 auto; color: var(--ink-soft); }
+
+  .contact-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+
+  form{ display:flex; flex-direction:column; gap: 20px; }
+  .field{ display:flex; flex-direction:column; gap:8px; }
+  .field label{ font-family: var(--font-mono); font-size: 11px; letter-spacing:0.1em; text-transform:uppercase; color: var(--ink-soft); }
+  .field input, .field select, .field textarea{
+    font-family: var(--font-body); font-size: 15px;
+    border: none; border-bottom: 1px solid var(--ink); background: transparent;
+    padding: 10px 2px; color: var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{ outline:none; border-color: var(--maroon); }
+  textarea{ resize: vertical; min-height: 110px; }
+  form .btn{ align-self:flex-start; margin-top:6px; border:none; cursor:pointer; }
+
+  .info-card{ border: 1px solid var(--line); padding: 32px; margin-bottom: 24px; }
+  .info-card h4{ font-size: 17px; margin-bottom: 12px; }
+  .info-card p, .info-card a{ font-size: 14px; color: var(--ink-soft); display:block; margin-bottom: 8px; }
+  .info-card a:hover{ color: var(--maroon); }
+
+  .faq-item{ padding: 26px 0; border-top: 1px solid var(--line); }
+  .faq-item:first-child{ border-top:none; }
+  .faq-item h4{ font-size: 17px; margin-bottom: 8px; }
+  .faq-item p{ color: var(--ink-soft); font-size: 15px; }
+
+  @media (max-width: 760px){ .contact-grid{ grid-template-columns: 1fr; gap: 40px; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Vaastra — The Heritage Craft">
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="heritage.html">Heritage</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <span class="tag">Contact</span>
+  <h1 style="margin-top:18px;">Tell us what you're <em>looking for.</em></h1>
+  <p>Whether it's a piece from the shop, a custom weave, or a question about shipping to your country — write to us directly.</p>
+</section>
+
+<div class="gamosa-border"></div>
+
+<section class="section">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="tag" style="margin-bottom:18px; display:block;">Send an Enquiry</span>
+        <form action="mailto:vaastratheheritagecraft@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="Name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="Email" required>
+          </div>
+          <div class="field">
+            <label for="country">Country / City</label>
+            <input type="text" id="country" name="Country" placeholder="So we know where this is shipping">
+          </div>
+          <div class="field">
+            <label for="interest">I'm Interested In</label>
+            <select id="interest" name="Interest">
+              <option>A piece from the Shop</option>
+              <option>A custom-made order</option>
+              <option>Wholesale / stockist enquiry</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="Message" placeholder="Tell us the piece, the occasion, or your measurements if relevant." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--solid">Send Enquiry</button>
+          <p class="tag" style="text-transform:none; letter-spacing:0.02em; color: var(--ink-soft); margin-top:-6px;">Opens your email app with this filled in — nothing is sent automatically from this page.</p>
+        </form>
+      </div>
+
+      <div class="reveal">
+        <div class="info-card">
+          <h4>Reach Us Directly</h4>
+          <a href="mailto:vaastratheheritagecraft@gmail.com">vaastratheheritagecraft@gmail.com</a>
+          <a href="tel:+918876941629">+91 88769 41629 (Call / WhatsApp)</a>
+          <a href="tel:+916003505611">+91 60035 05611 (Call / WhatsApp)</a>
+          <a href="https://www.instagram.com/vaastraofficial_?igsh=aXozMmFtamo1ZGp5" target="_blank" rel="noopener">Instagram ↗</a>
+          <a href="https://www.facebook.com/profile.php?id=61585839546589" target="_blank" rel="noopener">Facebook ↗</a>
+        </div>
+        <div class="info-card">
+          <h4>Where We Weave &amp; Where We Work</h4>
+          <p><strong style="color:var(--ink); font-family:var(--font-mono); font-size:12px; letter-spacing:0.05em; text-transform:uppercase;">Manufacturing Unit</strong><br>Naruathan, Dhemaji, Assam</p>
+          <p style="margin-top:14px;"><strong style="color:var(--ink); font-family:var(--font-mono); font-size:12px; letter-spacing:0.05em; text-transform:uppercase;">Head Office</strong><br>Amulapotty, Dibrugarh, Assam</p>
+          <p style="margin-top:14px;">Visits to the loom can sometimes be arranged for serious custom orders — ask us.</p>
+        </div>
+        <div class="info-card">
+          <h4>Response Time</h4>
+          <p>We're a small household operation, not a call centre — expect a reply within 1–2 working days.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight" style="background: var(--ivory);">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <span class="tag">Before You Write In</span>
+      <h2 style="font-size:30px;">A few things people usually ask</h2>
+    </div>
+    <div class="faq-item">
+      <h4>Do you deliver outside Assam?</h4>
+      <p>We deliver PAN India as standard. For international orders, write to us first — we'll confirm cost and delivery time for your country.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Can I get a piece in different measurements?</h4>
+      <p>For most mekhela sador and sador orders, yes — share your measurements in the message field and we'll confirm what's possible.</p>
+    </div>
+    <div class="faq-item">
+      <h4>How long until my order is ready?</h4>
+      <p>Anywhere from 1 to 6 weeks depending on the piece, since most items are woven after you order rather than pulled from a stockroom.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is this real Muga silk?</h4>
+      <p>Yes — reared, reeled and woven in our own household in Assam. We're happy to explain how to tell genuine Muga apart from synthetic imitations.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Vaastra — The Heritage Craft</h4>
+        <p style="max-width:280px;">Handwoven Assamese ethnic wear — mekhela sador, riha, gamusa and more — made under one roof in Assam. Custom orders welcome. PAN India delivery.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="heritage.html">Heritage</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <p class="addr"><strong>Manufacturing Unit</strong>Naruathan, Dhemaji, Assam</p>
+        <p class="addr"><strong>Head Office</strong>Amulapotty, Dibrugarh, Assam</p>
+      </div>
+      <div>
+        <h4>Reach Us</h4>
+        <a href="mailto:vaastratheheritagecraft@gmail.com">vaastratheheritagecraft@gmail.com</a>
+        <a href="tel:+918876941629">+91 88769 41629</a>
+        <a href="tel:+916003505611">+91 60035 05611</a>
+        <a href="https://www.instagram.com/vaastraofficial_?igsh=aXozMmFtamo1ZGp5" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/profile.php?id=61585839546589" target="_blank" rel="noopener">Facebook ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Vaastra — The Heritage Craft, Assam.</span>
+      <span>Woven by hand. Always.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
